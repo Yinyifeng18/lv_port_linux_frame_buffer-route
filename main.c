@@ -9,7 +9,16 @@
 
 #include "lvf.h"
 
+
+#define MY_DISP_HOR_RES    1280
+#define MY_DISP_VER_RES    720
+#define BYTE_PER_PIXEL     4  // ARGB8888
+
+
+
 #define DISP_BUF_SIZE (720 * 1280)
+
+
 
 int main(void)
 {
